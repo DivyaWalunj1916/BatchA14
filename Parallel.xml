@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Basics.Prioritization"/>
+      <class name="CrossBrowser.TestCase1"/>
+      <class name="Basics.DependencyOnMethods"/>
+      <class name="Basics.CreatingDependency"/>
+      <class name="DDT.DataProviderForLoop"/>
+      <class name="Basics.HybridClass"/>
+      <class name="Basics.ConfigurationMethod"/>
+      <class name="Basics.IgnoreTestScript"/>
+      <class name="Basics.TestNgMainMethod"/>
+      <class name="DDT.DataProviderAndDDT"/>
+      <class name="DDT.PrimeNumbers"/>
+      <class name="DDT.OddAndEven"/>
+      <class name="DDT.ReadfromExcel"/>
+      <class name="DDT.RealTimeProperties"/>
+      <class name="Basics.TestCase1"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
